@@ -11,7 +11,7 @@ NEON_GREEN = "#06D6A0"
 WHITE = "#F8F9FA"
 
 PALETTE = [NEON_CYAN, NEON_PINK, NEON_YELLOW, NEON_PURPLE, NEON_GREEN]
-#sffsdfsdfsdgfd
+#sffsdfsdfsdgfdkubvkbjvkcxbc
 
 class GameIntroWindow:
 
