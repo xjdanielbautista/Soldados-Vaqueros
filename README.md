@@ -1,9 +1,18 @@
-# Soldados-Vaqueros
-Videojuego de soldados y vaquero
-• Juguetes y coleccionismo: Figuras clásicas de plástico o plomo inspiradas en el Lejano Oeste (soldados de caballería, cowboys, indios y caballos), muy populares desde mediados del siglo XX con marcas como Comansi, Reamsa o Jecsan. Si buscas comprar paquetes de figuras de este tipo en línea, puedes revisar el catálogo de Juguetes Indios Y Vaqueros en MercadoLibre.
+# Nombre del Juego — Pantalla de Inicio (`intro.py`)
 
+## Temática y ambientación
+Este proyecto presenta una aventura con temática de **soldados y vaqueros**, combinando la acción táctica y el espíritu militar con el entorno fronterizo y del lejano oeste. La pantalla de inicio (`intro.py`) establece esta identidad visual desde el primer momento mediante una ventana interactiva con barra de carga y menú principal.
 
-• Historia y cine del Oeste: La relación histórica y cinematográfica entre fuerzas militares (como la caballería o unidades de frontera) y vaqueros o rancheros. También existe la Operación Cowboy, un episodio de la Segunda Guerra Mundial en 1945 donde participaron soldados estadounidenses, tropas alemanas y cosacos para rescatar caballos lipizzanos.
+## Contenido de la pantalla de inicio
+* **Ambientación visual:** Interfaz gráfica enfocada en el contraste entre el equipo de campaña/soldados y el estilo clásico de vaqueros.
+* **Carga inicial:** Barra de progreso animada previa al menú principal.
+* **Opciones del menú:**
+  * **Nueva Partida:** Inicia la sesión de juego.
+  * **Controles:** Muestra las teclas básicas de movimiento y acción.
+  * **Salir:** Cierra la ventana de inicio.
 
+## Cómo ejecutar la pantalla de inicio
+Desde la carpeta del repositorio en terminal o PowerShell:
 
-• Noticias de seguridad: En el contexto actual de México, es común ver notas sobre enfrentamientos armados entre fuerzas militares y grupos delictivos en distintas regiones del país.
+```bash
+python intro.py
